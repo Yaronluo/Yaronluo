@@ -24,13 +24,6 @@
   </picture>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Yaronluo/BILI-For-Android-TV">01 客厅里的演唱会</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Yaronluo/dsh-plugin-git-workbench">02 后台的调音台</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Yaronluo/Bgmori">03 幕间休息</a>
-</p>
 
 <p align="center">
   <picture>
@@ -40,12 +33,4 @@
   </picture>
   <br />
   <sub>唯的贪吃蛇正在偷吃茶点…</sub>
-</p>
-
-<p align="center">
-  <a href="https://yaronluo.com">yaronluo.com</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:luoyangrun@gmail.com">Email</a>
-  &nbsp;·&nbsp;
-  <a href="https://x.com/Yaronluo">X @Yaronluo</a>
 </p>
