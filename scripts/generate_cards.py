@@ -71,10 +71,10 @@ PROJECTS = [
 
 MEMBER_FIELDS = [
     ("所属", 45, "樱丘女子高中 · 轻音部（GitHub 分校）", "yellow"),
-    ("担当", 45, "吉他手 &amp; 主唱 · 全栈开发", "pink"),
-    ("喜欢", 45, "甜点、红茶、吉他与新项目", "matcha"),
+    ("担当", 45, "吉他手 &amp; 主唱 · Agent 开发 / Java 全栈", "pink"),
+    ("理念", 45, "所有项目都是兴趣开发", "matcha"),
     ("口头禅", 57, "“先吃块蛋糕再 debug 吧～”", "yellow"),
-    ("常用乐器", 68, "Kotlin · Swift · JavaScript · Python", "pink"),
+    ("常用乐器", 68, "Java · Spring Boot · LLM Agent · Python", "pink"),
 ]
 
 
@@ -399,7 +399,7 @@ def build_projects(theme: str, d: dict) -> str:
   <circle cx="56" cy="44" r="16" fill="{c['yellow_bg']}" stroke="{c['yellow_border']}" stroke-width="1.6"/>
   {note_single(53, 49, 0.65, c['yellow_dark'])}
   <text x="84" y="52" class="title-cn" font-size="24" fill="{c['brown']}">演奏曲目</text>
-  <text x="940" y="50" text-anchor="end" class="title-cn" font-size="13.5" fill="{c['muted']}">把喜欢的事，一首一首认真弹好。</text>
+  <text x="940" y="50" text-anchor="end" class="title-cn" font-size="13.5" fill="{c['muted']}">所有项目都是兴趣开发，一首一首认真弹好。</text>
   <line x1="40" y1="68" x2="960" y2="68" stroke="{c['line']}" stroke-width="2" stroke-dasharray="2 9" stroke-linecap="round" opacity=".9"/>
 {''.join(rows)}
 """

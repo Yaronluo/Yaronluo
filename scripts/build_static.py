@@ -30,6 +30,7 @@ from svg_common import (  # noqa: E402
 
 TYPING_LINES = [
     "平泽唯推し ♪",
+    "Agent 开发 · Java 全栈",
     "放学后茶会，来一杯茶吗？",
     "Guitar & Vocal · 吉他手兼主唱",
     "私、軽音部に入ります！",
@@ -62,6 +63,9 @@ def build_banner(theme: str) -> str:
     ]
     slot = 3.6
     cycle = slot * len(TYPING_LINES)
+    p1 = 0.108 / cycle * 100
+    p2 = 3.283 / cycle * 100
+    p3 = 3.499 / cycle * 100
     css = (
         font_css(fonts)
         + COMMON_CSS
@@ -77,7 +81,7 @@ def build_banner(theme: str) -> str:
 @keyframes floatB{{0%,100%{{transform:translate(0,0) rotate(0deg)}}50%{{transform:translate(2px,-6px) rotate(-5deg)}}}}
 @keyframes twinkle{{0%,100%{{opacity:.25}}50%{{opacity:1}}}}
 @keyframes steam{{0%{{opacity:0;transform:translateY(8px)}}35%{{opacity:.8}}70%{{opacity:.45}}100%{{opacity:0;transform:translateY(-14px)}}}}
-@keyframes lineFade{{0%{{opacity:0}}0.5%{{opacity:1}}15.2%{{opacity:1}}16.2%{{opacity:0}}100%{{opacity:0}}}}
+@keyframes lineFade{{0%{{opacity:0}}{p1:.3f}%{{opacity:1}}{p2:.3f}%{{opacity:1}}{p3:.3f}%{{opacity:0}}100%{{opacity:0}}}}
 @keyframes blink{{0%,49%{{opacity:1}}50%,100%{{opacity:0}}}}
 @media (prefers-reduced-motion: reduce){{*{{animation:none !important}}.line{{display:none}}.static-tagline{{display:inline}}}}
 """
@@ -169,7 +173,7 @@ def build_banner(theme: str) -> str:
 
   <!-- typing animation (falls back to a static tagline for reduced motion) -->
 {chr(10).join(typing_groups)}
-  <text x="65" y="241" class="body static-tagline" font-weight="500" font-size="14.5" fill="{c['muted']}">Guitar &amp; Code · 平泽唯推し · Android / Swift / JavaScript</text>
+  <text x="65" y="241" class="body static-tagline" font-weight="500" font-size="14.5" fill="{c['muted']}">Guitar &amp; Code · 平泽唯推し · Agent 开发 / Java 全栈</text>
 """
     return svg_doc(1000, 280, defs, body, "Yaron Luo · 放学后茶会，开始泡茶了")
 

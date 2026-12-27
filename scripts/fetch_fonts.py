@@ -47,8 +47,10 @@ ALL_TEXT = "".join(
         "DSH 社区 Git 工作台 · 分支 / Diff / 提交 / 工作树",
         "原生 Bangumi 客户端 · SwiftUI · Liquid Glass",
         "Android TV JavaScript Swift 查看仓库",
-        # footer
+        # footer / tech identity
         "放学后茶会，明天见！ Have a nice tea time ♪",
+        "理念 Agent 开发 · Java 全栈 所有项目都是兴趣开发，一首一首认真弹好。",
+        "Java · Spring Boot · LLM Agent · Python",
         # full latin + digits + punctuation for dynamic values
         "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789",
         ".,:;!?+-/()[]'\"“”～·★♪♫▌—…&%#@_=<>",
