@@ -28,7 +28,7 @@
   <rect x="756" y="87" width="80" height="22" rx="11" fill="#3E3025" stroke="#5E4835" stroke-width="1.2"/>
   <text x="796.0" y="101.8" text-anchor="middle" class="body" font-weight="700" font-size="10.5" fill="#F0C659">Android TV</text>
   <path d="M 858.00 90.50 L 859.94 95.33 L 865.13 95.68 L 861.14 99.02 L 862.41 104.07 L 858.00 101.30 L 853.59 104.07 L 854.86 99.02 L 850.87 95.68 L 856.06 95.33 Z" fill="#F0C659"/>
-  <text x="870" y="103" class="round" font-weight="800" font-size="15" fill="#FFF1D6">65</text>
+  <text x="870" y="103" class="round" font-weight="800" font-size="15" fill="#FFF1D6">66</text>
   <circle cx="936" cy="98" r="16" fill="#3E3025" stroke="#5E4835" stroke-width="1.6"/>
   <path d="M 929 98 H 942 M 936.5 92.5 L 942 98 L 936.5 103.5" fill="none" stroke="#F0C659" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 
